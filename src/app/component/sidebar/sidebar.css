@@ -1,0 +1,16 @@
+:host {
+  display: block;
+  margin: 2rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+
+.badge {
+  margin-left: 0.5rem;
+  font-size: 0.9em;
+}
